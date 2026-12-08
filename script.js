@@ -1,5 +1,5 @@
 // Update this email address to the workshop's real enquiry email.
-const WORKSHOP_EMAIL = "info@shardatechnicalworkshop.com";
+const WORKSHOP_EMAIL = "ravigaddamwar.cha@gmail.com";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
