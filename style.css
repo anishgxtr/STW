@@ -11,3 +11,24 @@
 .footer{background:#111513;color:white;padding:35px 0 20px}.footer-main{display:flex;align-items:center;justify-content:space-between;padding-bottom:30px}.footer-brand .brand-name{color:white}.footer-main>p,.footer-main>a:last-child{font-size:9px;letter-spacing:1.6px;color:#a8afa8}.footer-bottom{border-top:1px solid #303832;padding-top:18px;display:flex;justify-content:space-between;color:#7f887f;font-size:9px;letter-spacing:1px}
 @media(max-width:850px){.nav{gap:18px}.about-grid{gap:45px}.contact-grid{gap:40px;grid-template-columns:1fr 390px}.service-card{padding:22px 16px}.trust-inner{flex-wrap:wrap;justify-content:center;padding:18px 0}.trust-inner i{display:none}}
 @media(max-width:650px){.container{width:min(100% - 34px,1160px)}.topbar-inner{font-size:8px}.topbar-inner span:last-child{display:none}.nav-wrap{height:68px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:20px 24px 25px;flex-direction:column;align-items:stretch;gap:20px;border-bottom:1px solid #ddd}.nav.open{display:flex}.nav-cta{text-align:center}.hero{min-height:610px}.hero-content{padding:75px 0}.hero h1{font-size:66px}.hero:after{right:-340px}.hero-stamp{right:8%;top:16%;font-size:9px}.hero-copy{font-size:13px;max-width:340px}.hero-actions{align-items:flex-start;flex-direction:column;gap:20px}.hero-note{margin-top:55px}.trust-inner{gap:14px;font-size:8px}.section,.about-section,.contact-section{padding:75px 0}.section-heading{display:block}.section-heading>p{margin-top:20px}.section h2,.about-copy h2{font-size:58px}.service-grid{grid-template-columns:1fr 1fr}.service-card{min-height:265px;border-bottom:1px solid #d8d9d2}.service-card:nth-child(2){border-right:0}.service-card:nth-child(3){border-bottom:0}.service-card:nth-child(4){border-bottom:0;border-right:0}.about-grid{grid-template-columns:1fr;gap:50px}.about-visual{min-height:330px}.gear-art{font-size:135px}.about-copy h2{font-size:57px}.about-points{gap:15px}.work-grid{grid-template-columns:1fr 1fr}.work-tile.work-large{grid-column:span 2;min-height:250px}.work-tile.work-tall{min-height:250px}.work-tile{min-height:220px;padding:16px}.contact-grid{grid-template-columns:1fr;gap:45px}.contact-section h2{font-size:65px}.contact-form{padding:24px}.footer-main{align-items:flex-start;gap:22px;flex-direction:column}.footer-bottom{gap:12px;flex-direction:column}.small-note{line-height:1.5}}
+/* SERVICE CARD IMAGES */
+
+.service-image {
+  width: 100%;
+  height: 135px;
+  overflow: hidden;
+  margin: 22px 0 20px;
+  background: #d8d9d2;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.06);
+}
