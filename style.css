@@ -136,3 +136,9 @@
   object-fit: cover;
   object-position: center;
 }
+.about-visual .visual-frame::before,
+.about-visual .visual-frame::after,
+.about-visual .gear-art {
+  display: none !important;
+  content: none !important;
+}
